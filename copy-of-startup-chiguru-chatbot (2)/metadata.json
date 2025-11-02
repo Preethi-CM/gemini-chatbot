@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Startup Chiguru Chatbot",
+  "description": "An AI assistant to guide users through Karnataka’s startup ecosystem, with features for chat, audio transcription, and text-to-speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
